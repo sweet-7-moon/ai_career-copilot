@@ -1,0 +1,8 @@
+{
+  "name": "ai-career-copilot",
+  "version": "1.0.0",
+  "type": "module",
+  "devDependencies": {
+    "vercel": "^69.4.0"
+  }
+}
